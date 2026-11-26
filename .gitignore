@@ -18,3 +18,6 @@ build
 .build
 .deps
 CMakeSettings.json
+build-docker
+dist
+.docker-cache
